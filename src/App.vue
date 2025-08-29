@@ -14,7 +14,8 @@ export default {
   setup(){
     let car=reactive({
       name:'奔驰',
-      price:'40W'
+      price:'40W',
+      addres:'北京'
     })
 
     provide('car',car) //给自己的后代组件传递数据
